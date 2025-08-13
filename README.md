@@ -3,4 +3,4 @@ yoke
 
 > Infrastructure as Code. But actually!
 
-- (References)[./REFERENCES.md]
+- [References](./REFERENCES.md)
